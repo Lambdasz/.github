@@ -24,6 +24,7 @@ Lambdasz builds the **Aerial Analytics Platform**: a desktop application that pr
   * [Screenshots](#screenshots)
   * [Repositories](#repositories)
   * [License](#license)
+  * [Contributors](#contributors)
 <!-- TOC -->
 <!-- prettier-ignore-end -->
 
@@ -105,3 +106,33 @@ Earlier module prototypes stay public for reference: [Module-5-Vegetation-Covera
 The platform and every plugin are licensed under the GNU General Public License v3.0 or later.
 
 Copyright © 2026 Lambdaz.
+
+## Contributors
+
+Thanks to the 21 people who built the platform and its plugins. Avatars link to each profile; the commit history is in the [contributors graph](https://github.com/Lambdasz/Aerial-Analytics-Platform/graphs/contributors).
+
+<p>
+  <a href="https://github.com/muhammadzaini213" title="muhammadzaini213"><img src="https://avatars.githubusercontent.com/u/163093916?s=64&v=4" width="48" height="48" alt="muhammadzaini213"></a>
+  <a href="https://github.com/andinaufal120" title="andinaufal120"><img src="https://avatars.githubusercontent.com/u/111062395?s=64&v=4" width="48" height="48" alt="andinaufal120"></a>
+  <a href="https://github.com/Leaqmin-raptorgate" title="Leaqmin-raptorgate"><img src="https://avatars.githubusercontent.com/u/203925807?s=64&v=4" width="48" height="48" alt="Leaqmin-raptorgate"></a>
+  <a href="https://github.com/perhanjay" title="perhanjay"><img src="https://avatars.githubusercontent.com/u/190119618?s=64&v=4" width="48" height="48" alt="perhanjay"></a>
+  <a href="https://github.com/Sulthan-eng" title="Sulthan-eng"><img src="https://avatars.githubusercontent.com/u/197575485?s=64&v=4" width="48" height="48" alt="Sulthan-eng"></a>
+  <a href="https://github.com/ZAZW27" title="ZAZW27"><img src="https://avatars.githubusercontent.com/u/83214694?s=64&v=4" width="48" height="48" alt="ZAZW27"></a>
+  <a href="https://github.com/XTheGreat" title="XTheGreat"><img src="https://avatars.githubusercontent.com/u/243139175?s=64&v=4" width="48" height="48" alt="XTheGreat"></a>
+  <a href="https://github.com/Yoga141" title="Yoga141"><img src="https://avatars.githubusercontent.com/u/145885631?s=64&v=4" width="48" height="48" alt="Yoga141"></a>
+  <a href="https://github.com/nplrahman922" title="nplrahman922"><img src="https://avatars.githubusercontent.com/u/71004159?s=64&v=4" width="48" height="48" alt="nplrahman922"></a>
+  <a href="https://github.com/dvazaa" title="dvazaa"><img src="https://avatars.githubusercontent.com/u/325186719?s=64&v=4" width="48" height="48" alt="dvazaa"></a>
+  <a href="https://github.com/Drawing-pen" title="Drawing-pen"><img src="https://avatars.githubusercontent.com/u/194772539?s=64&v=4" width="48" height="48" alt="Drawing-pen"></a>
+  <a href="https://github.com/TerranoJF" title="TerranoJF"><img src="https://avatars.githubusercontent.com/u/114379240?s=64&v=4" width="48" height="48" alt="TerranoJF"></a>
+  <a href="https://github.com/daedara007" title="daedara007"><img src="https://avatars.githubusercontent.com/u/187511153?s=64&v=4" width="48" height="48" alt="daedara007"></a>
+  <a href="https://github.com/ferdiTRG" title="ferdiTRG"><img src="https://avatars.githubusercontent.com/u/210204190?s=64&v=4" width="48" height="48" alt="ferdiTRG"></a>
+  <a href="https://github.com/Aldreno263" title="Aldreno263"><img src="https://avatars.githubusercontent.com/u/210209211?s=64&v=4" width="48" height="48" alt="Aldreno263"></a>
+  <a href="https://github.com/Daburbf" title="Daburbf"><img src="https://avatars.githubusercontent.com/u/210204036?s=64&v=4" width="48" height="48" alt="Daburbf"></a>
+  <a href="https://github.com/CrispySpinach" title="CrispySpinach"><img src="https://avatars.githubusercontent.com/u/138289355?s=64&v=4" width="48" height="48" alt="CrispySpinach"></a>
+  <a href="https://github.com/NathanaelPrasetyo2006" title="NathanaelPrasetyo2006"><img src="https://avatars.githubusercontent.com/u/210200046?s=64&v=4" width="48" height="48" alt="NathanaelPrasetyo2006"></a>
+  <a href="https://github.com/uprcs-voyager" title="uprcs-voyager"><img src="https://avatars.githubusercontent.com/u/175426224?s=64&v=4" width="48" height="48" alt="uprcs-voyager"></a>
+  <a href="https://github.com/ymnaaz" title="ymnaaz"><img src="https://avatars.githubusercontent.com/u/189946307?s=64&v=4" width="48" height="48" alt="ymnaaz"></a>
+  <a href="https://github.com/alishh97" title="alishh97"><img src="https://avatars.githubusercontent.com/u/209610739?s=64&v=4" width="48" height="48" alt="alishh97"></a>
+</p>
+
+Every plugin repository has its own contributors too: [vegetation detection](https://github.com/Lambdasz/Aerial-Plugin-RGB-Vegetation-Detection/graphs/contributors), [coverage](https://github.com/Lambdasz/Aerial-Plugin-Vegetation-Coverage-Analytics/graphs/contributors), [condition](https://github.com/Lambdasz/Aerial-Plugin-Vegetation-Condition-Analysis/graphs/contributors), [tree detection](https://github.com/Lambdasz/Aerial-Plugin-Tree-Detection/graphs/contributors), [land cover](https://github.com/Lambdasz/Aerial-Plugin-RGB-Landcover-Classification/graphs/contributors), [template](https://github.com/Lambdasz/Aerial-Plugin-Template/graphs/contributors).
