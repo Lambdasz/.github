@@ -132,6 +132,10 @@ Thanks to the 21 people who built the platform and its plugins. Avatars link to 
 
 Every plugin repository has its own contributors too: [vegetation detection](https://github.com/Lambdasz/Aerial-Plugin-RGB-Vegetation-Detection/graphs/contributors), [coverage](https://github.com/Lambdasz/Aerial-Plugin-Vegetation-Coverage-Analytics/graphs/contributors), [condition](https://github.com/Lambdasz/Aerial-Plugin-Vegetation-Condition-Analysis/graphs/contributors), [tree detection](https://github.com/Lambdasz/Aerial-Plugin-Tree-Detection/graphs/contributors), [land cover](https://github.com/Lambdasz/Aerial-Plugin-RGB-Landcover-Classification/graphs/contributors), [template](https://github.com/Lambdasz/Aerial-Plugin-Template/graphs/contributors).
 
+## Socials
+
+- [HuggingFace](https://huggingface.co/lambdaz2404) — model weights and datasets
+
 ## License
 
 The platform and every plugin are licensed under the GNU General Public License v3.0 or later.
