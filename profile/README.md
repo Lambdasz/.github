@@ -12,6 +12,7 @@ Lambdasz builds the **Aerial Analytics Platform**: a desktop application that pr
 [![Rust](https://img.shields.io/badge/Rust-2021-D2691E?style=for-the-badge&logo=rust&logoColor=white)](https://rust-lang.org/)
 [![Plugins](https://img.shields.io/badge/Plugins-6-8B0000?style=for-the-badge&logo=codefactor&logoColor=white)](https://github.com/orgs/Lambdasz/repositories?q=Aerial-Plugin)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-D2691E?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/Lambdasz/Aerial-Analytics-Platform/blob/main/LICENSE.md)
+[![HuggingFace](https://img.shields.io/badge/HuggingFace-lambdaz2404-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/lambdaz2404)
 
 ## Table of Contents
 
