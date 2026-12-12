@@ -101,12 +101,6 @@ Screenshots use six photographs of Aukerman Park, Ohio, from the public OpenDron
 
 Earlier module prototypes stay public for reference: [Module-5-Vegetation-Coverage-Analytics-Disco](https://github.com/Lambdasz/Module-5-Vegetation-Coverage-Analytics-Disco), [Module-6-Experiment](https://github.com/Lambdasz/Module-6-Experiment), [Module-7-Potencial-Men](https://github.com/Lambdasz/Module-7-Potencial-Men), [Module-8-Alpha-Omega](https://github.com/Lambdasz/Module-8-Alpha-Omega), [Module-10-Simple-Temporal-Change-Analysis](https://github.com/Lambdasz/Module-10-Simple-Temporal-Change-Analysis) and [Test_Dashboard_Aerial](https://github.com/Lambdasz/Test_Dashboard_Aerial).
 
-## License
-
-The platform and every plugin are licensed under the GNU General Public License v3.0 or later.
-
-Copyright © 2026 Lambdaz.
-
 ## Contributors
 
 Thanks to the 21 people who built the platform and its plugins. Avatars link to each profile; the commit history is in the [contributors graph](https://github.com/Lambdasz/Aerial-Analytics-Platform/graphs/contributors).
@@ -136,3 +130,9 @@ Thanks to the 21 people who built the platform and its plugins. Avatars link to 
 </p>
 
 Every plugin repository has its own contributors too: [vegetation detection](https://github.com/Lambdasz/Aerial-Plugin-RGB-Vegetation-Detection/graphs/contributors), [coverage](https://github.com/Lambdasz/Aerial-Plugin-Vegetation-Coverage-Analytics/graphs/contributors), [condition](https://github.com/Lambdasz/Aerial-Plugin-Vegetation-Condition-Analysis/graphs/contributors), [tree detection](https://github.com/Lambdasz/Aerial-Plugin-Tree-Detection/graphs/contributors), [land cover](https://github.com/Lambdasz/Aerial-Plugin-RGB-Landcover-Classification/graphs/contributors), [template](https://github.com/Lambdasz/Aerial-Plugin-Template/graphs/contributors).
+
+## License
+
+The platform and every plugin are licensed under the GNU General Public License v3.0 or later.
+
+Copyright © 2026 Lambdaz.
