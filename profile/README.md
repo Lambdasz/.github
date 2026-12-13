@@ -6,7 +6,7 @@ Lambdasz builds the **Aerial Analytics Platform**: a desktop application that pr
   <img src="./assets/thumbnail.webp" alt="Aerial photograph of a park with the caption Every flight captures the ground" width="100%">
 </p>
 
-[![Aerial Analytics Platform](https://img.shields.io/badge/Aerial%20Analytics%20Platform-v1.0.0-8B0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lambdasz/Aerial-Analytics-Platform)
+[![Aerial Analytics Platform](https://img.shields.io/badge/Aerial%20Analytics%20Platform-v2.9.6-8B0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lambdasz/Aerial-Analytics-Platform)
 [![Tauri](https://img.shields.io/badge/Tauri-2-D2691E?style=for-the-badge&logo=tauri&logoColor=white)](https://v2.tauri.app/)
 [![React](https://img.shields.io/badge/React-19-8B0000?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
 [![Rust](https://img.shields.io/badge/Rust-2021-D2691E?style=for-the-badge&logo=rust&logoColor=white)](https://rust-lang.org/)
@@ -38,7 +38,7 @@ The platform has eleven modules: image and project management, the plugin system
 
 ## Plugins
 
-Every plugin is its own repository. Download the ZIP from the repository page, or clone it. Each plugin follows the same `plugin.yaml` contract, so the app can install it without a code change.
+Every plugin is its own repository and publishes an installable ZIP in its GitHub releases. In the app, open the **Plugin Manager**, choose **Install plugin**, and pick the ZIP for your system; the app can then enable, configure and run it without a code change. Model weights are downloaded separately, after you confirm the download.
 
 | Plugin | Module | What it does | Source |
 | :----- | :----: | :----------- | :----- |
