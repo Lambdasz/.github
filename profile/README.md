@@ -103,7 +103,7 @@ Earlier module prototypes stay public for reference: [Module-5-Vegetation-Covera
 
 ## Contributors
 
-Thanks to the 31 people who built the platform, its plugins and the prototypes before them, across every Lambdasz repository. Avatars are ordered by commits and link to each profile.
+Thanks to the 31 people who built the platform, its plugins and the prototypes before them, across every Lambdasz repository. Avatars are ordered by commits across all repositories and link to each profile.
 
 <p>
   <a href="https://github.com/muhammadzaini213" title="muhammadzaini213"><img src="https://avatars.githubusercontent.com/u/163093916?s=64&v=4" width="48" height="48" alt="muhammadzaini213"></a>
@@ -139,29 +139,25 @@ Thanks to the 31 people who built the platform, its plugins and the prototypes b
   <a href="https://github.com/Reiyya10" title="Reiyya10"><img src="https://avatars.githubusercontent.com/u/187687430?s=64&v=4" width="48" height="48" alt="Reiyya10"></a>
 </p>
 
-<details>
-<summary><b>Who worked on which repository</b></summary>
+<details open>
+<summary><b>Who built each plugin</b></summary>
 
-| Repository | Part | Contributors |
-| :--------- | :--- | :----------- |
-| [Aerial-Analytics-Platform](https://github.com/Lambdasz/Aerial-Analytics-Platform) | Application | [muhammadzaini213](https://github.com/muhammadzaini213), [perhanjay](https://github.com/perhanjay), [andinaufal120](https://github.com/andinaufal120), [nplrahman922](https://github.com/nplrahman922), [ZAZW27](https://github.com/ZAZW27), [Leaqmin-raptorgate](https://github.com/Leaqmin-raptorgate), [XTheGreat](https://github.com/XTheGreat), [Sulthan-eng](https://github.com/Sulthan-eng), [Yoga141](https://github.com/Yoga141), [Drawing-pen](https://github.com/Drawing-pen), [daedara007](https://github.com/daedara007), [Daburbf](https://github.com/Daburbf), [dvazaa](https://github.com/dvazaa), [Sansc0lD](https://github.com/Sansc0lD), [ferdiTRG](https://github.com/ferdiTRG), [fiturbra438-art](https://github.com/fiturbra438-art), [N1Coder](https://github.com/N1Coder), [NathanaelPrasetyo2006](https://github.com/NathanaelPrasetyo2006), [TerranoJF](https://github.com/TerranoJF), [Aldreno263](https://github.com/Aldreno263), [alishh97](https://github.com/alishh97), [amalyeAa](https://github.com/amalyeAa), [CrispySpinach](https://github.com/CrispySpinach), [HyWicakkkkk](https://github.com/HyWicakkkkk), [NabilArif1422](https://github.com/NabilArif1422), [uprcs-voyager](https://github.com/uprcs-voyager), [ymnaaz](https://github.com/ymnaaz) |
-| [Aerial-Plugin-RGB-Vegetation-Detection](https://github.com/Lambdasz/Aerial-Plugin-RGB-Vegetation-Detection) | Plugin, Module 4 | [muhammadzaini213](https://github.com/muhammadzaini213), [alishh97](https://github.com/alishh97) |
-| [Aerial-Plugin-Vegetation-Coverage-Analytics](https://github.com/Lambdasz/Aerial-Plugin-Vegetation-Coverage-Analytics) | Plugin, Module 5 | [muhammadzaini213](https://github.com/muhammadzaini213), [uprcs-voyager](https://github.com/uprcs-voyager) |
-| [Aerial-Plugin-Vegetation-Condition-Analysis](https://github.com/Lambdasz/Aerial-Plugin-Vegetation-Condition-Analysis) | Plugin, Module 6 | [muhammadzaini213](https://github.com/muhammadzaini213) |
-| [Aerial-Plugin-Tree-Detection](https://github.com/Lambdasz/Aerial-Plugin-Tree-Detection) | Plugin, Module 7 | [muhammadzaini213](https://github.com/muhammadzaini213) |
-| [Aerial-Plugin-RGB-Landcover-Classification](https://github.com/Lambdasz/Aerial-Plugin-RGB-Landcover-Classification) | Plugin, Module 8 | [muhammadzaini213](https://github.com/muhammadzaini213), [CrispySpinach](https://github.com/CrispySpinach), [ferdiTRG](https://github.com/ferdiTRG), [Reiyya10](https://github.com/Reiyya10) |
-| [Aerial-Plugin-Template](https://github.com/Lambdasz/Aerial-Plugin-Template) | Plugin template | [muhammadzaini213](https://github.com/muhammadzaini213) |
-| [homebrew-tap](https://github.com/Lambdasz/homebrew-tap) | Packaging | [muhammadzaini213](https://github.com/muhammadzaini213) |
-| [Module-5-Vegetation-Coverage-Analytics-Disco](https://github.com/Lambdasz/Module-5-Vegetation-Coverage-Analytics-Disco) | Prototype, Module 5 | [uprcs-voyager](https://github.com/uprcs-voyager) |
-| [Module-6-Experiment](https://github.com/Lambdasz/Module-6-Experiment) | Prototype, Module 6 | [N1Coder](https://github.com/N1Coder) |
-| [Module-7-Potencial-Men](https://github.com/Lambdasz/Module-7-Potencial-Men) | Prototype, Module 7 | [Daburbf](https://github.com/Daburbf), [V1ncensius](https://github.com/V1ncensius) |
-| [Module-8-Alpha-Omega](https://github.com/Lambdasz/Module-8-Alpha-Omega) | Prototype, Module 8 | [CrispySpinach](https://github.com/CrispySpinach), [muhammadzaini213](https://github.com/muhammadzaini213) |
-| [Module-10-Simple-Temporal-Change-Analysis](https://github.com/Lambdasz/Module-10-Simple-Temporal-Change-Analysis) | Prototype, Module 10 | [ymnaaz](https://github.com/ymnaaz), [jxmineee](https://github.com/jxmineee), [dvaanf](https://github.com/dvaanf), [amalyeAa](https://github.com/amalyeAa) |
-| [Test_Dashboard_Aerial](https://github.com/Lambdasz/Test_Dashboard_Aerial) | Prototype, Module 11 | [ZAZW27](https://github.com/ZAZW27) |
+The plugins were written in the platform repository (and, before that, in the module prototypes) and later moved into their own repositories, so each plugin repository's contributors graph shows mostly the person who moved and synced the code. This table credits the plugin authors instead, from the history of `plugins/` in the platform repository and the prototype repositories. Shared changes that touched every plugin at once (the YAML contract, batch chaining, formatting, version bumps and source syncs) are not counted as plugin authorship.
+
+| Module | Plugin | Authors | Prototype |
+| :----: | :----- | :------ | :-------- |
+| 4 | [RGB Vegetation Detection](https://github.com/Lambdasz/Aerial-Plugin-RGB-Vegetation-Detection) | [Drawing-pen](https://github.com/Drawing-pen), [alishh97](https://github.com/alishh97) | — |
+| 5 | [Vegetation Coverage Analytics](https://github.com/Lambdasz/Aerial-Plugin-Vegetation-Coverage-Analytics) | [daedara007](https://github.com/daedara007), [uprcs-voyager](https://github.com/uprcs-voyager), [NabilArif1422](https://github.com/NabilArif1422) | [Module-5-Vegetation-Coverage-Analytics-Disco](https://github.com/Lambdasz/Module-5-Vegetation-Coverage-Analytics-Disco) |
+| 6 | [Vegetation Condition Analysis](https://github.com/Lambdasz/Aerial-Plugin-Vegetation-Condition-Analysis) | [Aldreno263](https://github.com/Aldreno263), [N1Coder](https://github.com/N1Coder), [Drawing-pen](https://github.com/Drawing-pen) | [Module-6-Experiment](https://github.com/Lambdasz/Module-6-Experiment) |
+| 7 | [Tree Detection & Counting](https://github.com/Lambdasz/Aerial-Plugin-Tree-Detection) | [NathanaelPrasetyo2006](https://github.com/NathanaelPrasetyo2006), [Daburbf](https://github.com/Daburbf), [V1ncensius](https://github.com/V1ncensius) | [Module-7-Potencial-Men](https://github.com/Lambdasz/Module-7-Potencial-Men) |
+| 8 | [RGB Land-Cover Classification](https://github.com/Lambdasz/Aerial-Plugin-RGB-Landcover-Classification) | [ferdiTRG](https://github.com/ferdiTRG), [CrispySpinach](https://github.com/CrispySpinach), [Reiyya10](https://github.com/Reiyya10) | [Module-8-Alpha-Omega](https://github.com/Lambdasz/Module-8-Alpha-Omega) |
+| 2 | [Plugin Template](https://github.com/Lambdasz/Aerial-Plugin-Template) | [muhammadzaini213](https://github.com/muhammadzaini213) | — |
+
+Every plugin was synced into the platform repository and later moved to its own repository by [muhammadzaini213](https://github.com/muhammadzaini213). The platform repository itself (Modules 1–3 and 9–11, and the plugin system) is credited in its [contributors graph](https://github.com/Lambdasz/Aerial-Analytics-Platform/graphs/contributors); [ZAZW27](https://github.com/ZAZW27) also built the [Test_Dashboard_Aerial](https://github.com/Lambdasz/Test_Dashboard_Aerial) prototype for Module 11, and [ymnaaz](https://github.com/ymnaaz), [jxmineee](https://github.com/jxmineee), [dvaanf](https://github.com/dvaanf), [amalyeAa](https://github.com/amalyeAa) the [Module-10-Simple-Temporal-Change-Analysis](https://github.com/Lambdasz/Module-10-Simple-Temporal-Change-Analysis) prototype.
 
 </details>
 
-Counts come from each repository's [contributors graph](https://github.com/Lambdasz/Aerial-Analytics-Platform/graphs/contributors), which lists commits made with an email linked to a GitHub account; work merged under another name or done outside commits (reviews, testing, design, reports) does not show here.
+Commit counts only include commits made with an email linked to a GitHub account; work merged under another name or done outside commits (reviews, testing, design, reports) does not show here.
 
 ## Socials
 
